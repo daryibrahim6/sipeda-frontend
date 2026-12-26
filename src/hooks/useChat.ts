@@ -1,5 +1,4 @@
 import { useState, useCallback } from 'react';
-import { SYSTEM_PROMPT } from '../lib/chat-config';
 
 export interface Message {
   id: number;
@@ -16,7 +15,7 @@ const INITIAL_MESSAGE: Message = {
   timestamp: new Date(),
 };
 
-export function useChat(model: string) {
+export function useChat() {
   const [messages, setMessages] = useState<Message[]>([INITIAL_MESSAGE]);
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -51,11 +50,7 @@ export function useChat(model: string) {
             'Content-Type': 'application/json',
           },
           body: JSON.stringify({
-            model,
-            messages: [
-              { role: 'system', content: SYSTEM_PROMPT },
-              ...history,
-            ],
+            messages: history,
           }),
         });
 
@@ -86,7 +81,7 @@ export function useChat(model: string) {
           {
             id: Date.now(),
             role: 'assistant',
-            content: `⚠️ Terjadi kesalahan:\n\n\`${errMsg}\`\n\nSilakan coba lagi beberapa saat lagi atau hubungi langsung PMI Indramayu di 0234-271648.`,
+            content: `⚠️ Terjadi kesalahan:\n\n\`${errMsg}\`\n\nSilakan coba lagi beberapa saat lagi.`,
             timestamp: new Date(),
             isError: true,
           },
@@ -95,7 +90,7 @@ export function useChat(model: string) {
         setIsLoading(false);
       }
     },
-    [messages, isLoading, model]
+    [messages, isLoading]
   );
 
   const clearChat = useCallback(() => {

@@ -97,7 +97,7 @@ export function RegisterForm({ schedule, onRegistrationSuccess }: Props) {
         `🕐 ${formatTime(schedule.waktu_mulai)} – ${formatTime(schedule.waktu_selesai)} WIB\n` +
         `📍 ${schedule.lokasi?.nama_lokasi ?? '-'}\n\n` +
         `Tunjukkan kode ini ke petugas saat datang.\n` +
-        `SIPEDA — PMI Kabupaten Indramayu`;
+        `SIPEDA, proyek mata kuliah`;
       try {
         const waRes = await fetch('/api/send-wa', {
           method: 'POST',

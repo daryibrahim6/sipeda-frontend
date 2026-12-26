@@ -6,11 +6,10 @@ import ChatHeader from './chat/ChatHeader';
 import ChatWindow from './chat/ChatWindow';
 import ChatInput from './chat/ChatInput';
 import { useChat } from '@/hooks/useChat';
-import { MODEL } from '@/lib/chat-config';
 
 export function DonorChatbot() {
   const [isOpen, setIsOpen] = useState(false);
-  const { messages, isLoading, sendMessage, clearChat } = useChat(MODEL);
+  const { messages, isLoading, sendMessage, clearChat } = useChat();
 
   return (
     <>

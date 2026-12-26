@@ -171,7 +171,7 @@ export function FormStep({ form, set, nikError, errorMsg, onSubmit }: Props) {
       </button>
 
       <p className="text-xs text-[var(--color-text-muted)] text-center">
-        Data hanya digunakan untuk keperluan donor darah PMI Indramayu.
+        Ini formulir contoh. Jangan isi NIK, nomor telepon, atau alamat asli.
       </p>
     </form>
   );

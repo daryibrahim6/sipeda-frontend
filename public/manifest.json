@@ -1,7 +1,7 @@
 {
   "name": "SIPEDA — Sistem Informasi Pendonoran Darah",
   "short_name": "SIPEDA",
-  "description": "Portal informasi donor darah PMI Kabupaten Indramayu — temukan lokasi, cek stok darah real-time, dan daftar jadwal donor.",
+  "description": "Proyek mata kuliah: contoh portal donor darah. Bukan layanan resmi.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FDFBF7",

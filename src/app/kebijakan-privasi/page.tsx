@@ -11,7 +11,8 @@ const sections = [
         icon: Shield,
         title: '1. Pengumpulan Data Pribadi',
         content: [
-            'Kami mengumpulkan data pribadi yang Anda berikan secara sukarela saat mendaftar donor darah, termasuk:',
+            'SIPEDA adalah proyek mata kuliah, bukan layanan resmi. Jangan mengisi data asli di situs ini.',
+            'Formulir contohnya meminta data berikut:',
             'Nama lengkap, nomor KTP/NIK, nomor telepon, alamat email, tanggal lahir, jenis kelamin, alamat, golongan darah, dan riwayat donor.',
             'Data dikumpulkan melalui formulir registrasi online di situs SIPEDA maupun formulir fisik di lokasi donor.',
         ],
@@ -24,7 +25,7 @@ const sections = [
             '• Verifikasi dan pencatatan donor darah',
             '• Komunikasi jadwal donor dan informasi terkait',
             '• Penerbitan sertifikat/kartu donor digital',
-            '• Pelaporan statistik anonim ke PMI Kabupaten Indramayu',
+            '• Contoh laporan statistik di halaman admin',
             '• Peningkatan layanan SIPEDA',
             'Data tidak akan digunakan untuk tujuan komersial atau pemasaran tanpa persetujuan eksplisit Anda.',
         ],
@@ -33,7 +34,7 @@ const sections = [
         icon: Lock,
         title: '3. Penyimpanan & Keamanan Data',
         content: [
-            'Data Anda disimpan di server Supabase yang aman dengan enkripsi TLS/SSL. Akses ke data pribadi dibatasi hanya untuk petugas yang berwenang (admin dan petugas lapangan PMI).',
+            'Data Anda disimpan di server Supabase yang aman dengan enkripsi TLS/SSL. Akses ke data pribadi dibatasi hanya untuk petugas yang berwenang (admin dan petugas).',
             'Kami menerapkan Row Level Security (RLS) untuk memastikan setiap pengguna hanya dapat mengakses data yang menjadi haknya.',
             'Password akun admin/petugas di-hash dan tidak pernah disimpan dalam bentuk plain text.',
         ],
@@ -48,7 +49,7 @@ const sections = [
             '• Meminta penghapusan data pribadi Anda (Hapus Akun)',
             '• Membatasi pemrosesan data Anda',
             '• Menarik persetujuan yang telah diberikan sebelumnya',
-            'Untuk menghapus akun dan data Anda, silakan hubungi PMI Kabupaten Indramayu melalui kontak di bawah.',
+            'Untuk menghapus akun dan data Anda, kirim email ke pembuat melalui kontak di bawah.',
         ],
     },
     {
@@ -68,7 +69,6 @@ const sections = [
             'Data dapat dibagikan ke pihak ketiga hanya jika:',
             '• Diwajibkan oleh hukum atau peraturan yang berlaku',
             '• Atas persetujuan eksplisit dari Anda',
-            '• Untuk keperluan operasional PMI Kabupaten Indramayu (seperti pencatatan stok darah)',
             'Layanan pihak ketiga yang kami gunakan: Supabase (database & autentikasi), Vercel (hosting), Fonnte (WhatsApp gateway) — semuanya memiliki kebijakan privasi yang ketat.',
         ],
     },
@@ -77,11 +77,8 @@ const sections = [
         title: '7. Kontak & Pengaduan',
         content: [
             'Jika Anda memiliki pertanyaan, keluhan, atau ingin menggunakan hak Anda terkait data pribadi, silakan hubungi:',
-            'PMI Kabupaten Indramayu',
-            'Jl. DI. Panjaitan No. 54, Kabupaten Indramayu, Jawa Barat',
-            'Telepon: 0811-919-8611',
-            'Email: pmi.indramayu@gmail.com',
-            'Kami akan merespons dalam waktu 3×24 jam kerja.',
+            'Dary Ibrahim Akram (pembuat)',
+            'Email: daryibrahimakram@gmail.com',
         ],
     },
 ];

@@ -36,7 +36,7 @@ export function generateMonthlyReport(data: ReportData) {
   doc.text('SIPEDA — Laporan Bulanan', pageW / 2, 20, { align: 'center' });
   doc.setFontSize(10);
   doc.setFont('helvetica', 'normal');
-  doc.text('PMI Kabupaten Indramayu', pageW / 2, 30, { align: 'center' });
+  doc.text('Proyek mata kuliah, data contoh', pageW / 2, 30, { align: 'center' });
   y = 50;
 
   // ── Title ──

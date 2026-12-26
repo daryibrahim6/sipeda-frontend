@@ -5,7 +5,7 @@ import { FAQ_LIST, type FAQItem } from '@/lib/faq-data';
 
 export const metadata: Metadata = {
   title: 'Syarat Donor Darah',
-  description: 'Pelajari syarat, proses, dan hal yang perlu dipersiapkan sebelum donor darah di PMI Indramayu.',
+  description: 'Pelajari syarat, proses, dan hal yang perlu dipersiapkan sebelum donor darah.',
 };
 
 export const revalidate = 3600; // cache 1 jam
@@ -61,7 +61,7 @@ const PROSES_DONOR = [
   {
     step: '04',
     title: 'Istirahat & Konsumsi',
-    desc: 'Istirahat minimal 10 menit, minum dan makan snack yang disediakan PMI.',
+    desc: 'Istirahat minimal 10 menit, minum dan makan snack yang disediakan.',
     durasi: '10–15 menit',
   },
 ];
@@ -279,20 +279,12 @@ export default function SyaratDonorPage() {
                 </Link>
               </div>
 
-              {/* Kontak PMI */}
+              {/* Catatan */}
               <div className="bg-white border border-[var(--color-border-muted)] rounded-2xl p-6 shadow-[var(--shadow-card)]">
-                <h3 className="font-bold text-[var(--color-text-primary)] mb-3">Kontak PMI Indramayu</h3>
-                <div className="space-y-2 text-sm">
-                  <div className="text-[var(--color-text-secondary)]">
-                    📞 <a href="tel:+628119198611" className="text-[var(--color-primary)] font-medium hover:underline">0811-919-8611</a>
-                  </div>
-                  <div className="text-[var(--color-text-secondary)]">
-                    📍 Jl. Jenderal Sudirman No. 1, Indramayu
-                  </div>
-                  <div className="text-[var(--color-text-muted)] text-xs">
-                    Layanan darurat tersedia 24 jam
-                  </div>
-                </div>
+                <h3 className="font-bold text-[var(--color-text-primary)] mb-3">Catatan</h3>
+                <p className="text-sm text-[var(--color-text-secondary)]">
+                  Situs ini proyek mata kuliah. Keputusan layak donor tetap di tangan petugas unit donor darah.
+                </p>
               </div>
 
             </div>

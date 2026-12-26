@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { Phone, Mail, MapPin, MessageCircle } from 'lucide-react';
+import { Mail } from 'lucide-react';
 
 const layanan = [
   { label: 'Peta Lokasi', href: '/peta' },
@@ -35,7 +35,7 @@ export default function Footer() {
             Setetes Darah Anda,<br />Harapan Hidup Mereka
           </h2>
           <p className="text-gray-400 text-sm mb-8 max-w-lg mx-auto">
-            Informasi stok darah real-time, jadwal donor terdekat, dan pendaftaran online di Kabupaten Indramayu.
+            Contoh alur donor darah: stok, jadwal, dan pendaftaran online. Data di situs ini bukan data sungguhan.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/jadwal"
@@ -60,18 +60,9 @@ export default function Footer() {
               <span className="text-white font-bold text-base">SIPEDA</span>
             </div>
             <p className="text-sm leading-relaxed text-gray-500 mb-5">
-              Sistem Informasi Pendonoran Darah Kabupaten Indramayu. Memudahkan
-              masyarakat menemukan lokasi, stok, dan jadwal donor darah.
+              Sistem Informasi Pendonoran Darah, proyek mata kuliah Dary Ibrahim Akram
+              dan tim.
             </p>
-            <a
-              href="https://wa.me/628119198611"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-green-600 to-emerald-600 text-white text-xs font-semibold rounded-2xl hover:from-green-700 hover:to-emerald-700 transition-all duration-200 shadow-sm"
-            >
-              <MessageCircle className="w-3.5 h-3.5" />
-              Chat WhatsApp PMI
-            </a>
           </div>
 
           {/* Layanan */}
@@ -111,41 +102,20 @@ export default function Footer() {
             <h3 className="text-white text-sm font-semibold mb-4 uppercase tracking-wide">
               Kontak
             </h3>
-            <ul className="space-y-3.5">
-              <li className="flex items-center gap-2.5 text-sm text-gray-500">
-                <Phone className="w-4 h-4 text-red-500 flex-shrink-0" />
-                <a href="tel:+628119198611" className="hover:text-white transition-colors">
-                  0811-919-8611
-                </a>
-              </li>
-              <li className="flex items-center gap-2.5 text-sm text-gray-500">
-                <MessageCircle className="w-4 h-4 text-green-500 flex-shrink-0" />
-                <a
-                  href="https://wa.me/628119198611"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-white transition-colors"
-                >
-                  WhatsApp PMI
-                </a>
-              </li>
-              <li className="flex items-center gap-2.5 text-sm text-gray-500">
-                <Mail className="w-4 h-4 text-red-500 flex-shrink-0" />
-                <a href="mailto:pmi.indramayu@gmail.com" className="hover:text-white transition-colors">
-                  pmi.indramayu@gmail.com
-                </a>
-              </li>
-              <li className="flex items-start gap-2.5 text-sm text-gray-500">
-                <MapPin className="w-4 h-4 text-red-500 flex-shrink-0 mt-0.5" />
-                <span>Jl. DI. Panjaitan No. 54,<br />Kabupaten Indramayu, Jawa Barat</span>
-              </li>
-            </ul>
+            <p className="text-sm leading-relaxed text-gray-500 mb-3.5">
+              Situs ini proyek mata kuliah, bukan layanan resmi. Untuk kebutuhan darah,
+              hubungi rumah sakit atau unit donor darah terdekat.
+            </p>
+            <a href="mailto:daryibrahimakram@gmail.com" className="flex items-center gap-2.5 text-sm text-gray-500 hover:text-white transition-colors">
+              <Mail className="w-4 h-4 text-red-500 flex-shrink-0" />
+              Email pembuat
+            </a>
           </div>
         </div>
 
         {/* Bottom */}
         <div className="mt-12 pt-6 border-t border-gray-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-600">
-          <p>© {year} SIPEDA — Kabupaten Indramayu. All rights reserved.</p>
+          <p>© {year} SIPEDA, proyek mata kuliah.</p>
           <div className="flex items-center gap-4">
             <Link href="/kebijakan-privasi" className="hover:text-white transition-colors">
               Kebijakan Privasi

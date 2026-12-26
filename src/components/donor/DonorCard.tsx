@@ -134,7 +134,7 @@ export default function DonorCard({ data }: Props) {
                         </div>
                         <div>
                             <div style={{ fontSize: 14, fontWeight: 700, color: '#fff', letterSpacing: 1 }}>SIPEDA</div>
-                            <div style={{ fontSize: 9, color: 'rgba(255,255,255,0.7)' }}>PMI Kab. Indramayu</div>
+                            <div style={{ fontSize: 9, color: 'rgba(255,255,255,0.7)' }}>Contoh, proyek mata kuliah</div>
                         </div>
                     </div>
                     <div style={{ fontSize: 8, color: 'rgba(255,255,255,0.5)', textAlign: 'right' as const, textTransform: 'uppercase' as const, letterSpacing: 1 }}>

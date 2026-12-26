@@ -4,7 +4,7 @@ import JadwalClient from '@/components/jadwal/JadwalClient';
 
 export const metadata: Metadata = {
   title: 'Jadwal Donor Darah',
-  description: 'Daftar jadwal kegiatan donor darah di Kabupaten Indramayu.',
+  description: 'Contoh jadwal donor darah dari proyek mata kuliah SIPEDA.',
 };
 
 export default async function JadwalPage() {

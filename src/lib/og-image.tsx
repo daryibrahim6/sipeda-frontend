@@ -10,7 +10,7 @@ export async function renderOgImage(opts: {
   badge?: string;
 }): Promise<ImageResponse> {
   const { title, description, badge } = opts;
-  const desc = description ?? 'Portal informasi donor darah Kabupaten Indramayu.';
+  const desc = description ?? 'Contoh portal donor darah, proyek mata kuliah.';
 
   return new ImageResponse(
     (
@@ -64,7 +64,7 @@ export async function renderOgImage(opts: {
           SIPEDA
         </div>
         <div style={{ fontSize: 22, opacity: 0.85, marginBottom: 32 }}>
-          PMI Kabupaten Indramayu
+          Bukan layanan resmi
         </div>
 
         {/* Title */}

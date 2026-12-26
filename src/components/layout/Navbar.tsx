@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useState, useRef, useEffect } from 'react';
-import { ChevronDown, Phone, Menu, X } from 'lucide-react';
+import { ChevronDown, Menu, X } from 'lucide-react';
 
 const mainNav = [
   { href: '/', label: 'Beranda' },
@@ -143,11 +143,6 @@ export default function Navbar() {
         {/* Col 3: CTA + Hamburger */}
         <div className="justify-self-end flex items-center gap-2">
           <div className="hidden md:flex items-center gap-2">
-          <a href="tel:+628119198611"
-            className="flex items-center justify-center w-10 h-10 rounded-full text-[var(--color-text-muted)] hover:text-[var(--color-primary)] hover:bg-[var(--color-primary-subtle)] transition-colors"
-            title="Darurat (Telepon PMI)">
-              <Phone className="w-4 h-4" />
-            </a>
             <Link href="/jadwal"
               className={`px-4 sm:px-5 py-2 text-sm font-bold rounded-full transition-all shadow-sm active:scale-95 bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-primary-accent)] text-white hover:from-[var(--color-primary-dark)] hover:to-[var(--color-primary)]`}>
               Daftar Donor
@@ -177,11 +172,6 @@ export default function Navbar() {
               {l.label}
             </Link>
           ))}
-          <a href="tel:+628119198611"
-            className="flex items-center gap-3 px-4 py-2.5 mt-2 text-sm text-red-700 font-bold rounded-xl bg-red-50 border border-red-200 hover:bg-red-100 transition-colors">
-            <Phone className="w-4 h-4" />
-            Darurat — Hubungi PMI
-          </a>
         </div>
       )}
     </header>

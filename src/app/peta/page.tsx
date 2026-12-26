@@ -10,11 +10,11 @@ import MapWrapper from '@/components/map/MapWrapper';
 
 export const metadata: Metadata = {
   title: 'Peta Lokasi Donor',
-  description: 'Peta interaktif semua lokasi donor darah aktif di Kabupaten Indramayu.',
+  description: 'Contoh peta lokasi donor darah dari proyek mata kuliah SIPEDA.',
   alternates: { canonical: '/peta' },
   openGraph: {
     title: 'Peta Lokasi Donor — SIPEDA',
-    description: 'Peta interaktif semua lokasi donor darah aktif di Kabupaten Indramayu.',
+    description: 'Contoh peta lokasi donor darah dari proyek mata kuliah SIPEDA.',
   },
 };
 

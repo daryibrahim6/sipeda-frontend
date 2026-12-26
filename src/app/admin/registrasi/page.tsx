@@ -142,7 +142,7 @@ export default function AdminRegistrasiPage() {
         `*Update Status Pendaftaran Donor Darah*\n\n` +
         `Halo ${reg.nama},\n\n` +
         `Status pendaftaran kamu (${reg.kode_registrasi}) sekarang: *${STATUS_WA_LABELS[status]}*\n\n` +
-        `Terima kasih telah mendukung kegiatan donor darah PMI Kabupaten Indramayu. ❤️`;
+        `Terima kasih telah mendukung kegiatan donor darah. ❤️ (SIPEDA, proyek mata kuliah)`;
 
       try {
         const res = await fetch('/api/send-wa', {

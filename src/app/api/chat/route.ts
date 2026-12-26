@@ -1,10 +1,23 @@
 import { NextResponse } from 'next/server';
+import { buildChatBody } from '@/lib/chat-guard';
+import { rateLimitMiddleware } from '@/lib/rate-limit';
 
 export const runtime = 'nodejs'; // Use nodejs runtime
 
 export async function POST(request: Request) {
+  const rl = await rateLimitMiddleware({ maxRequests: 5, windowMs: 60_000 })(request);
+  if (!rl.allowed) {
+    return NextResponse.json(
+      { error: { message: `Terlalu banyak pesan. Coba lagi ${rl.retryAfter} detik lagi.` } },
+      { status: 429, headers: { 'Retry-After': String(rl.retryAfter) } },
+    );
+  }
+
   try {
-    const { messages, model } = await request.json();
+    const chatBody = buildChatBody(await request.json().catch(() => null));
+    if (!chatBody) {
+      return NextResponse.json({ error: { message: 'Pesan tidak sah.' } }, { status: 400 });
+    }
 
     const apiKey = process.env.OPENROUTER_API_KEY;
     if (!apiKey) {
@@ -22,12 +35,7 @@ export async function POST(request: Request) {
         'HTTP-Referer': process.env.NEXT_PUBLIC_SITE_URL || 'https://sipeda.vercel.app',
         'X-Title': 'SIPEDA Donor Chatbot',
       },
-      body: JSON.stringify({
-        model: model || 'openrouter/auto',
-        messages,
-        max_tokens: 1024,
-        temperature: 0.7,
-      }),
+      body: JSON.stringify(chatBody),
     });
 
     if (!response.ok) {

@@ -104,7 +104,7 @@ function FormModal({ editing, form, setForm, onSave, onClose, loading }: {
                 <div className="overflow-y-auto p-6 space-y-4 flex-1">
                     <div>
                         <label className="block text-sm font-medium text-[var(--color-text-secondary)] mb-1.5">Nama Lokasi <span className="text-red-500">*</span></label>
-                        <input type="text" required value={form.nama_lokasi} onChange={e => setForm(f => ({ ...f, nama_lokasi: e.target.value }))} placeholder="PMI Kabupaten Indramayu" className={inp} />
+                        <input type="text" required value={form.nama_lokasi} onChange={e => setForm(f => ({ ...f, nama_lokasi: e.target.value }))} placeholder="Unit Donor Darah" className={inp} />
                     </div>
                     <div className="grid grid-cols-2 gap-3">
                         <div>

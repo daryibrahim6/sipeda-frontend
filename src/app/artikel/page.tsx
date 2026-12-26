@@ -10,7 +10,7 @@ import { ArticleImagePlaceholder } from '@/components/ui/ArticleImagePlaceholder
 
 export const metadata: Metadata = {
   title: 'Artikel',
-  description: 'Baca artikel edukasi seputar donor darah, kesehatan, dan kegiatan PMI Indramayu.',
+  description: 'Baca artikel edukasi seputar donor darah, dan kesehatan.',
 };
 
 export const revalidate = 120;
@@ -33,7 +33,7 @@ export default async function ArtikelPage({
         <PageHeader
           badge="Edukasi & Info"
           title="Artikel"
-          description="Informasi seputar donor darah, tips kesehatan, dan kegiatan PMI Indramayu."
+          description="Informasi seputar donor darah, dan tips kesehatan."
         />
 
         <div className="page-container py-12">

@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: 'Halaman Tidak Ditemukan',
-    description: 'Halaman yang Anda cari tidak tersedia atau telah dipindahkan. Kembali ke beranda SIPEDA — donor darah Indramayu.',
+    description: 'Halaman yang Anda cari tidak tersedia atau telah dipindahkan. Kembali ke beranda SIPEDA.',
 };
 
 export default function NotFound() {
@@ -45,7 +45,7 @@ export default function NotFound() {
             </div>
 
             <div className="mt-16 text-xs text-gray-700">
-                © {new Date().getFullYear()} SIPEDA · PMI Kabupaten Indramayu
+                © {new Date().getFullYear()} SIPEDA, proyek mata kuliah
             </div>
         </div>
     );

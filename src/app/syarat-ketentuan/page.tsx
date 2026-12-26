@@ -3,7 +3,7 @@ import { Scale, AlertTriangle, Users, FileText, Ban, Heart } from 'lucide-react'
 
 export const metadata: Metadata = {
     title: 'Syarat & Ketentuan',
-    description: 'Syarat dan ketentuan penggunaan layanan SIPEDA — portal informasi donor darah PMI Kabupaten Indramayu.',
+    description: 'Syarat dan ketentuan penggunaan layanan SIPEDA — contoh portal donor darah, proyek mata kuliah.',
 };
 
 const sections = [
@@ -12,7 +12,7 @@ const sections = [
         title: '1. Penerimaan Ketentuan',
         content: [
             'Dengan mengakses dan menggunakan situs SIPEDA (https://sipeda.vercel.app), Anda menyetujui untuk terikat oleh Syarat & Ketentuan ini. Jika Anda tidak setuju dengan salah satu ketentuan, jangan gunakan layanan ini.',
-            'SIPEDA dikelola oleh PMI Kabupaten Indramayu untuk kepentingan informasi dan pelayanan donor darah.',
+            'SIPEDA adalah proyek mata kuliah yang dibuat Dary Ibrahim Akram dan tim. Situs ini bukan layanan resmi dan tidak melayani donor darah sungguhan.',
         ],
     },
     {
@@ -21,7 +21,7 @@ const sections = [
         content: [
             'Layanan SIPEDA tersedia untuk:',
             '• Masyarakat umum yang ingin mendaftar donor darah',
-            '• Petugas PMI yang bertugas mencatat kegiatan donor',
+            '• Petugas yang mencatat kegiatan donor',
             '• Admin dan superadmin yang mengelola sistem',
             'Setiap pengguna bertanggung jawab atas keakuratan data yang diberikan dan wajib menjaga kerahasiaan kredensial login.',
         ],
@@ -30,12 +30,12 @@ const sections = [
         icon: AlertTriangle,
         title: '3. Tanggung Jawab & Disclaimer',
         content: [
-            'Informasi stok darah bersifat real-time berdasarkan data yang dimasukkan oleh petugas. Terdapat jeda waktu antara pengambilan data fisik dengan pembaruan di sistem.',
+            'Stok darah dan jadwal di situs ini hanya contoh, bukan data sungguhan.',
             'SIPEDA tidak bertanggung jawab atas:',
             '• Kerugian akibat keterlambatan atau ketidakakuratan data',
             '• Gangguan akses akibat pemeliharaan sistem atau force majeure',
             '• Tindakan pengguna yang melanggar ketentuan',
-            'Data stok darah dan jadwal donor bersifat informatif. Keputusan medis tetap sepenuhnya wewenang petugas PMI.',
+            'Untuk kebutuhan darah atau keputusan medis, hubungi rumah sakit atau unit donor darah.',
         ],
     },
     {
@@ -55,17 +55,16 @@ const sections = [
         icon: Heart,
         title: '5. Layanan Donor Darah',
         content: [
-            'Pendaftaran donor online adalah fasilitas untuk mempercepat proses registrasi. Kehadiran dan kelayakan donor tetap diverifikasi oleh petugas PMI di lokasi.',
-            'Syarat donor darah mengikuti ketentuan PMI dan Palang Merah Indonesia yang berlaku secara nasional.',
+            'Pendaftaran donor di situs ini hanya contoh alur. Tidak ada kegiatan donor sungguhan di baliknya.',
+            'Syarat donor yang ditampilkan mengacu ke ketentuan umum donor darah di Indonesia.',
             'Donor darah bersifat sukarela dan tidak dipungut biaya.',
         ],
     },
     {
         icon: Scale,
-        title: '6. Hukum yang Berlaku',
+        title: '6. Sifat Halaman Ini',
         content: [
-            'Syarat & Ketentuan ini tunduk pada hukum Negara Kesatuan Republik Indonesia. Setiap sengketa akan diselesaikan melalui musyawarah atau jalur hukum di Pengadilan Negeri Indramayu.',
-            'Jika salah satu ketentuan dinyatakan tidak sah, ketentuan lainnya tetap berlaku.',
+            'Halaman ini contoh dari proyek mata kuliah, bukan perjanjian layanan sungguhan.',
         ],
     },
 ];
@@ -80,7 +79,7 @@ export default function SyaratKetentuanPage() {
                     </p>
                     <h1 className="text-4xl font-extrabold mb-3">Syarat & Ketentuan</h1>
                     <p className="text-gray-400 max-w-xl">
-                        Aturan penggunaan layanan SIPEDA — Sistem Informasi Pendonoran Darah Kabupaten Indramayu.
+                        Contoh aturan penggunaan SIPEDA, proyek mata kuliah.
                         Berlaku efektif sejak 1 Juni 2026.
                     </p>
                 </div>

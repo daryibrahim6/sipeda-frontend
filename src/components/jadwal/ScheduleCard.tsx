@@ -110,7 +110,7 @@ export function ScheduleCard({ schedule }: { schedule: Schedule }) {
         </Link>
         <a
           href={`https://wa.me/?text=${encodeURIComponent(
-            `📢 *Jadwal Donor Darah*\n\n📍 ${schedule.lokasi?.nama_lokasi ?? 'PMI Indramayu'}\n📅 ${formatDate(schedule.tanggal)}\n🕐 ${formatTime(schedule.waktu_mulai)} – ${formatTime(schedule.waktu_selesai)} WIB\n👥 Sisa kuota: ${schedule.sisa_kuota} slot\n\nDaftar di:\n🔗 https://sipeda.vercel.app/jadwal/${schedule.id}`
+            `📢 *Jadwal Donor Darah*\n\n📍 ${schedule.lokasi?.nama_lokasi ?? 'Lokasi contoh'}\n📅 ${formatDate(schedule.tanggal)}\n🕐 ${formatTime(schedule.waktu_mulai)} – ${formatTime(schedule.waktu_selesai)} WIB\n👥 Sisa kuota: ${schedule.sisa_kuota} slot\n\nDaftar di:\n🔗 https://sipeda.vercel.app/jadwal/${schedule.id}`
           )}`}
           target="_blank"
           rel="noopener noreferrer"

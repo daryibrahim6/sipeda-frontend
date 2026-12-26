@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ChevronDown, HelpCircle, Search, Phone, MessageCircle } from 'lucide-react';
+import { ChevronDown, HelpCircle, Search } from 'lucide-react';
 import { FAQ_LIST } from '@/lib/faq-data';
 import { StructuredData } from '@/components/seo/StructuredData';
 
 export const metadata: Metadata = {
     title: 'FAQ',
-    description: 'Pertanyaan yang sering ditanyakan seputar donor darah, syarat, proses, dan stok darah di PMI Indramayu.',
+    description: 'Pertanyaan yang sering ditanyakan seputar donor darah, syarat, proses, dan stok darah.',
 };
 
 const KATEGORI_LABEL: Record<string, string> = {
@@ -55,7 +55,7 @@ export default async function FAQPage() {
                         </p>
                         <h1 className="text-4xl font-extrabold mb-4">FAQ</h1>
                         <p className="text-[var(--color-text-muted)] max-w-xl mx-auto">
-                            Temukan jawaban atas pertanyaan yang sering ditanyakan seputar donor darah di PMI Indramayu.
+                            Temukan jawaban atas pertanyaan yang sering ditanyakan seputar donor darah.
                         </p>
 
                         {/* Quick search hint */}
@@ -118,17 +118,9 @@ export default async function FAQPage() {
                     <div className="mt-14 bg-[var(--color-primary-subtle)] border border-red-100 rounded-2xl p-8 text-center">
                         <h3 className="text-lg font-bold text-[var(--color-text-primary)] mb-2">Masih punya pertanyaan?</h3>
                         <p className="text-sm text-[var(--color-text-muted)] mb-6 max-w-md mx-auto">
-                            Tim PMI Indramayu siap membantu. Hubungi kami langsung melalui telepon atau WhatsApp.
+                            Situs ini proyek mata kuliah. Untuk pertanyaan medis, hubungi unit donor darah atau rumah sakit terdekat.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-3 justify-center">
-                            <a href="tel:+62234271648"
-                                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-red-600 text-white font-semibold text-sm rounded-xl hover:bg-red-700 active:scale-[0.97] transition-all">
-                                <Phone className="w-4 h-4" /> Telepon 0234-271648
-                            </a>
-                            <a href="https://wa.me/62234271648" target="_blank" rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-green-600 text-white font-semibold text-sm rounded-xl hover:bg-green-700 active:scale-[0.97] transition-all">
-                                <MessageCircle className="w-4 h-4" /> WhatsApp PMI
-                            </a>
                             <Link href="/tentang"
                                 className="inline-flex items-center justify-center gap-2 px-5 py-2.5 border border-[var(--color-border-muted)] text-[var(--color-text-secondary)] font-semibold text-sm rounded-xl hover:bg-[var(--color-section-alt)] active:scale-[0.97] transition-all">
                                 Tentang SIPEDA

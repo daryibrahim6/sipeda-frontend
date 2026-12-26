@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { CheckCircle, Clock, XCircle, Calendar, MapPin, ArrowLeft, Phone } from 'lucide-react';
+import { CheckCircle, Clock, XCircle, Calendar, MapPin, ArrowLeft } from 'lucide-react';
 
 import { getRegistrasiByKode } from '@/lib/api';
 import { formatDate, formatTime } from '@/lib/utils';
@@ -36,7 +36,7 @@ const STATUS_MAP: Record<string, {
     bg: string;
     desc: string;
 }> = {
-    pending: { label: 'Menunggu Konfirmasi', icon: Clock, color: 'text-amber-700', bg: 'bg-amber-50 border-amber-200', desc: 'Pendaftaranmu sedang diproses oleh petugas PMI.' },
+    pending: { label: 'Menunggu Konfirmasi', icon: Clock, color: 'text-amber-700', bg: 'bg-amber-50 border-amber-200', desc: 'Pendaftaranmu sedang diproses oleh petugas.' },
     confirmed: { label: 'Dikonfirmasi', icon: CheckCircle, color: 'text-green-700', bg: 'bg-green-50 border-green-200', desc: 'Pendaftaranmu sudah dikonfirmasi. Datang sesuai jadwal!' },
     hadir: { label: 'Sudah Hadir', icon: CheckCircle, color: 'text-blue-700', bg: 'bg-blue-50 border-blue-200', desc: 'Terima kasih! Kehadiranmu sudah tercatat.' },
     tidak_hadir: { label: 'Tidak Hadir', icon: XCircle, color: 'text-[var(--color-text-secondary)]', bg: 'bg-[var(--color-section-alt)] border-[var(--color-border-muted)]', desc: 'Kamu tidak hadir pada jadwal tersebut.' },
@@ -149,7 +149,7 @@ export default async function RegistrasiDetailPage({ params }: Props) {
                 <div className="h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent" />
 
                 <div className="text-sm text-[var(--color-text-muted)] leading-relaxed bg-amber-50 border border-amber-200 rounded-2xl p-4">
-                    Tunjukkan kode registrasi ini kepada petugas PMI pada hari kegiatan.
+                    Tunjukkan kode registrasi ini kepada petugas pada hari kegiatan.
                     Pastikan kamu datang tepat waktu dan sudah memenuhi{' '}
                     <Link href="/syarat-donor" className="text-[var(--color-primary)] font-semibold hover:underline">
                         syarat donor
@@ -159,17 +159,6 @@ export default async function RegistrasiDetailPage({ params }: Props) {
 
             <CancelRegistrasiButton kode={data.kode_registrasi} status={data.status} />
 
-            {/* Contact */}
-            <Card variant="flush" className="bg-[var(--color-section-alt)]/50 text-center !p-6 mt-6 rounded-3xl border border-[var(--color-border-muted)]">
-                <p className="text-sm text-[var(--color-text-muted)] mb-3">
-                    Ada pertanyaan? Hubungi PMI Indramayu
-                </p>
-                <a href="tel:+62234271648"
-                    className="inline-flex items-center justify-center gap-2 px-6 py-3 text-base font-semibold rounded-2xl bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-primary-accent)] text-white shadow-[var(--shadow-btn-primary)] hover:from-[var(--color-primary-dark)] hover:to-[var(--color-primary)] hover:shadow-[var(--shadow-btn-primary-hover)] active:scale-[0.97] transition-all">
-                    <Phone className="w-4 h-4" />
-                    0234-271648
-                </a>
-            </Card>
 
         </main>
     );

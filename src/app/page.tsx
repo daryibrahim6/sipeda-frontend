@@ -17,7 +17,7 @@ import { ArticleImagePlaceholder } from '@/components/ui/ArticleImagePlaceholder
 
 export const metadata: Metadata = {
   title: 'SIPEDA — Sistem Informasi Pendonoran Darah',
-  description: 'Platform informasi pendonoran darah resmi PMI Kabupaten Indramayu. Cek jadwal, stok darah, dan daftar donor online.',
+  description: 'Proyek mata kuliah: contoh platform informasi donor darah dengan jadwal, stok darah, dan pendaftaran online.',
 };
 
 export const revalidate = 60;
@@ -87,7 +87,7 @@ export default async function HomePage() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[var(--color-primary-muted)] opacity-75 motion-reduce:animate-none" style={{ animationIterationCount: 2 }} />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-[var(--color-primary)]" />
               </span>
-              Sistem Aktif · PMI Indramayu
+              Proyek mata kuliah · bukan layanan resmi
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold tracking-tight text-white leading-[1.1] mb-6 animate-fade-in-up stagger-1">
@@ -97,7 +97,7 @@ export default async function HomePage() {
             </h1>
 
             <p className="text-lg sm:text-xl text-gray-400 font-medium max-w-xl leading-relaxed mb-10 animate-fade-in-up stagger-2">
-              Platform resmi pendonoran darah. Cek ketersediaan kantong darah, cari jadwal terdekat, dan daftar antrean tanpa perlu repot datang.
+              Contoh platform donor darah: cek stok kantong darah, cari jadwal, dan daftar antrean. Data di situs ini bukan data sungguhan.
             </p>
 
             <div className="flex flex-col sm:flex-row items-start gap-4 animate-fade-in-up stagger-3">
@@ -196,7 +196,7 @@ export default async function HomePage() {
             </div>
           ) : (
             <div className="p-6 bg-white rounded-3xl border border-[var(--color-border-muted)]">
-              <EmptyState icon={<Droplets />} title="Data stok belum tersedia" description="Hubungi PMI Indramayu untuk informasi lebih lanjut" />
+              <EmptyState icon={<Droplets />} title="Data stok belum tersedia" description="Situs ini contoh, jadi data stoknya kosong" />
             </div>
           )}
         </RevealWrapper>
@@ -210,7 +210,7 @@ export default async function HomePage() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
             {[
               { icon: Calendar, step: '1', title: 'Cek & Daftar', desc: 'Pilih jadwal donor, isi data diri online, dapatkan kode registrasi.' },
-              { icon: MapPin, step: '2', title: 'Datang ke Lokasi', desc: 'Kunjungi PMI atau faskes terdekat sesuai jadwal yang dipilih.' },
+              { icon: MapPin, step: '2', title: 'Datang ke Lokasi', desc: 'Datang ke lokasi donor sesuai jadwal yang dipilih.' },
               { icon: Heart, step: '3', title: 'Donor Darah', desc: 'Tunjukkan kode registrasi, screening singkat, lalu donor darah.' },
             ].map(({ icon: Icon, step, title, desc }) => (
               <Card key={step} variant="default" className="p-6 text-center">

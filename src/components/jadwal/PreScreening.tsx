@@ -269,7 +269,7 @@ export function PreScreening({ tanggalLahir, jenisKelamin, onPass, onBack }: Pro
                         <div key={i} className="text-sm text-red-600 pl-6">• {msg}</div>
                     ))}
                     <p className="text-xs text-red-400 pl-6 mt-2">
-                        Silakan konsultasi dengan petugas PMI jika ada pertanyaan.
+                        Silakan konsultasi dengan petugas unit donor darah jika ada pertanyaan.
                     </p>
                 </div>
             )}
@@ -285,7 +285,7 @@ export function PreScreening({ tanggalLahir, jenisKelamin, onPass, onBack }: Pro
             </button>
 
             <p className="text-xs text-[var(--color-text-muted)] text-center">
-                Pre-screening berdasarkan standar PMI Pusat. Hasil akhir tetap ditentukan oleh petugas.
+                Pre-screening ini contoh. Hasil akhir tetap ditentukan oleh petugas.
             </p>
         </div>
     );

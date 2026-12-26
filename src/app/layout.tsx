@@ -13,7 +13,7 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-sans' });
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://sipeda.vercel.app';
 const SITE_NAME = 'SIPEDA';
-const SITE_DESC = 'Portal informasi donor darah Kabupaten Indramayu — temukan lokasi, cek stok darah real-time, dan daftar jadwal donor.';
+const SITE_DESC = 'Proyek mata kuliah: contoh portal donor darah dengan peta lokasi, stok darah, dan jadwal donor. Bukan layanan resmi.';
 
 const VERIFICATION_META: Record<string, string> = {};
 const googleVerif = process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION;
@@ -24,18 +24,18 @@ if (bingVerif) VERIFICATION_META['msvalidate.01'] = bingVerif;
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} — Sistem Informasi Pendonoran Darah Indramayu`,
+    default: `${SITE_NAME} — Sistem Informasi Pendonoran Darah (proyek mata kuliah)`,
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESC,
   applicationName: SITE_NAME,
   keywords: [
-    'donor darah', 'Indramayu', 'PMI', 'stok darah',
+    'donor darah', 'Indramayu', 'proyek mata kuliah', 'stok darah',
     'jadwal donor', 'SIPEDA', 'bank darah', 'pendonor',
   ],
-  authors: [{ name: 'PMI Kabupaten Indramayu' }],
+  authors: [{ name: 'Dary Ibrahim Akram dan tim' }],
   creator: 'SIPEDA',
-  publisher: 'PMI Kabupaten Indramayu',
+  publisher: 'Dary Ibrahim Akram dan tim',
   manifest: '/manifest.json',
 
   icons: {
@@ -57,26 +57,26 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: `${SITE_NAME} — Donor Darah Indramayu`,
+    title: `${SITE_NAME} — Proyek Mata Kuliah Donor Darah`,
     description: SITE_DESC,
     url: SITE_URL,
     siteName: SITE_NAME,
     locale: 'id_ID',
     type: 'website',
-    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SIPEDA — Donor Darah Indramayu' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SIPEDA — Proyek Mata Kuliah Donor Darah' }],
   },
 
   twitter: {
     card: 'summary_large_image',
-    title: `${SITE_NAME} — Donor Darah Indramayu`,
+    title: `${SITE_NAME} — Proyek Mata Kuliah Donor Darah`,
     description: SITE_DESC,
     images: ['/opengraph-image'],
   },
 
   robots: {
-    index: true,
-    follow: true,
-    googleBot: { index: true, follow: true },
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
   },
 
   ...(Object.keys(VERIFICATION_META).length > 0 ? { other: VERIFICATION_META } : {}),
@@ -95,18 +95,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         suppressHydrationWarning
         className={`${inter.variable} font-sans antialiased`}
       >
-        <StructuredData data={{
-          '@context': 'https://schema.org',
-          '@type': 'Organization',
-          name: 'PMI Kabupaten Indramayu',
-          alternateName: 'SIPEDA',
-          url: SITE_URL,
-          logo: `${SITE_URL}/logo.webp`,
-          description: SITE_DESC,
-          address: { '@type': 'PostalAddress', addressLocality: 'Indramayu', addressRegion: 'Jawa Barat', addressCountry: 'ID' },
-          contactPoint: [{ '@type': 'ContactPoint', telephone: '+62-234-271648', contactType: 'customer service' }],
-          sameAs: ['https://wa.me/62234271648'],
-        }} />
         <StructuredData data={{
           '@context': 'https://schema.org',
           '@type': 'WebSite',

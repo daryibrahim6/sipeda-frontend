@@ -137,7 +137,7 @@ export default function UnifiedLoginPage() {
                     </Suspense>
 
                     <p className="text-center text-xs text-[var(--color-text-muted)] font-medium mt-8">
-                        Akses sistem dibatasi. Hubungi PMI Indramayu jika belum memiliki kredensial.
+                        Halaman ini untuk admin dan petugas di proyek mata kuliah SIPEDA.
                     </p>
                 </div>
             </div>
@@ -153,7 +153,7 @@ export default function UnifiedLoginPage() {
                     </div>
                     <h2 className="text-4xl font-extrabold text-white tracking-tight mb-4">SIPEDA Core</h2>
                     <p className="text-lg text-[var(--color-text-muted)] max-w-md">
-                        Sistem Informasi Pendonoran Darah Terpadu. Akses eksklusif untuk staf PMI dan fasilitas kesehatan Indramayu.
+                        Sistem Informasi Pendonoran Darah, proyek mata kuliah.
                     </p>
                 </div>
             </div>

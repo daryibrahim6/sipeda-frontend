@@ -51,7 +51,7 @@ export function ConfirmStep({ form, errorMsg, onBack, onConfirm }: Props) {
       <div className="bg-[var(--color-warning)]/10 border border-[var(--color-warning)]/20 rounded-[var(--radius-lg)] p-4 mb-5">
         <p className="text-xs text-[var(--color-warning)]">
           Dengan menekan &quot;Konfirmasi &amp; Daftar&quot;, Anda menyatakan data yang diisi benar
-          dan bersedia mengikuti prosedur donor darah PMI.
+          dan bersedia mengikuti prosedur donor darah.
         </p>
       </div>
       <div className="flex gap-3">

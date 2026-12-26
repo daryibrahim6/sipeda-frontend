@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Droplets, MapPin, Phone, Mail, Clock, Users, Heart, Shield } from 'lucide-react';
+import { Droplets, MapPin, Mail, Clock, Users, Heart, Shield } from 'lucide-react';
 import Link from 'next/link';
 import { getStats } from '@/lib/api';
 
@@ -7,14 +7,12 @@ export const revalidate = 300; // revalidate setiap 5 menit
 
 export const metadata: Metadata = {
   title: 'Tentang SIPEDA',
-  description: 'Tentang Sistem Informasi Pendonoran Darah (SIPEDA) — platform digital PMI Kabupaten Indramayu.',
+  description: 'Tentang Sistem Informasi Pendonoran Darah (SIPEDA) — proyek mata kuliah, contoh platform donor darah.',
 };
 
 const milestones = [
-  { year: '2023', event: 'Inisiasi pengembangan SIPEDA sebagai proyek digitalisasi PMI Indramayu' },
-  { year: '2024', event: 'Peluncuran versi pertama dengan fitur jadwal dan stok darah' },
-  { year: '2025', event: 'Integrasi peta interaktif dan sistem registrasi online' },
-  { year: '2026', event: 'Pengembangan dashboard admin dan fitur analitik' },
+  { year: '2025', event: 'Juni: SIPEDA mulai dikerjakan sebagai proyek mata kuliah oleh tim empat orang' },
+  { year: '2026', event: 'Mei: purwarupa selesai dan dipresentasikan ke dosen' },
 ];
 
 const values = [
@@ -40,7 +38,6 @@ const team = [
   { name: 'Bunga Purwaningsih', role: 'UI/UX Designer', initial: 'BP' },
   { name: 'Chairani Nayu Nainggolan', role: 'Backend Developer', initial: 'CN' },
   { name: 'Muhammad Rijal Marzuq', role: 'Database & DevOps', initial: 'RM' },
-  { name: 'PMI Kabupaten Indramayu', role: 'Mitra & Pengelola Data', initial: 'PM' },
 ];
 
 export default async function TentangPage() {
@@ -54,14 +51,14 @@ export default async function TentangPage() {
             <div className="max-w-2xl">
               <div className="inline-flex items-center gap-2 bg-white/10 border border-white/10 rounded-full px-4 py-1.5 text-xs font-medium mb-6 text-gray-300">
                 <Droplets className="w-3.5 h-3.5 text-red-400" />
-                PMI Kabupaten Indramayu
+                Proyek mata kuliah
               </div>
               <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-4">
                 Tentang <span className="text-red-400">SIPEDA</span>
               </h1>
               <p className="text-lg text-[var(--color-text-muted)] leading-relaxed">
-                Sistem Informasi Pendonoran Darah Indramayu — platform digital yang menghubungkan
-                pendonor, penerima darah, dan fasilitas kesehatan di Kabupaten Indramayu.
+                Contoh platform yang menghubungkan pendonor, penerima darah, dan fasilitas
+                kesehatan. Situs ini bukan layanan resmi dan datanya bukan data sungguhan.
               </p>
             </div>
           </div>
@@ -80,19 +77,15 @@ export default async function TentangPage() {
                 </h2>
                 <div className="prose prose-gray max-w-none text-[var(--color-text-secondary)] space-y-4">
                   <p>
-                    SIPEDA lahir dari kebutuhan nyata di lapangan: calon pendonor kesulitan
-                    menemukan jadwal donor yang sesuai, keluarga pasien kebingungan mencari
-                    ketersediaan darah di saat darurat, dan PMI kewalahan mengelola data
-                    secara manual.
+                    SIPEDA dibuat untuk tugas mata kuliah. Masalah yang diambil: calon pendonor
+                    sulit menemukan jadwal donor, dan pencatatan stok darah sering masih manual.
                   </p>
                   <p>
-                    Platform ini menyederhanakan ekosistem donor darah di Kabupaten Indramayu
-                    menjadi satu pintu digital — dari pencarian lokasi, pengecekan stok,
-                    pendaftaran jadwal, hingga pemantauan data oleh admin PMI.
+                    Purwarupa ini mencakup pencarian lokasi, pengecekan stok, pendaftaran jadwal,
+                    dan pemantauan data oleh admin.
                   </p>
                   <p>
-                    Dikembangkan bersama PMI Kabupaten Indramayu, SIPEDA dirancang dengan
-                    prinsip mobile-first, aksesibel, dan mudah dioperasikan oleh siapa pun.
+                    Kodenya bisa dibaca di GitHub, repo sipeda-frontend.
                   </p>
                 </div>
               </div>
@@ -203,13 +196,11 @@ export default async function TentangPage() {
                 <p className="text-sm font-semibold text-[var(--color-primary)] uppercase tracking-widest mb-2">
                   Kontak
                 </p>
-                <h2 className="text-3xl font-bold text-[var(--color-text-primary)] mb-6">Hubungi Kami</h2>
+                <h2 className="text-3xl font-bold text-[var(--color-text-primary)] mb-6">Hubungi Pembuat</h2>
                 <div className="space-y-4">
                   {[
-                    { icon: MapPin, label: 'Alamat', value: 'Jl. DI. Panjaitan No. 54, Indramayu, Jawa Barat 45211' },
-                    { icon: Phone, label: 'Telepon', value: '(0234) 271648' },
-                    { icon: Mail, label: 'Email', value: 'pmi.indramayu@gmail.com' },
-                    { icon: Clock, label: 'Jam Layanan', value: 'Senin–Sabtu, 07:30–15:00 WIB' },
+                    { icon: Users, label: 'Pembuat', value: 'Dary Ibrahim Akram dan tim' },
+                    { icon: Mail, label: 'Email', value: 'daryibrahimakram@gmail.com' },
                   ].map(item => (
                     <div key={item.label} className="flex items-start gap-4">
                       <div className="w-10 h-10 bg-[var(--color-primary-subtle)] rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
@@ -230,7 +221,7 @@ export default async function TentangPage() {
                   <Droplets className="w-8 h-8 mb-4 text-red-200" />
                   <h3 className="text-xl font-bold mb-2">Siap Mendonor?</h3>
                   <p className="text-red-100 text-sm mb-4">
-                    Cek jadwal donor terdekat dan daftar sekarang. Kuota terbatas!
+                    Coba alur pendaftarannya dari halaman jadwal.
                   </p>
                   <Link href="/jadwal"
                     className="inline-flex items-center gap-2 px-5 py-2.5 bg-white text-red-700 font-semibold rounded-xl hover:bg-red-50 transition-colors text-sm">

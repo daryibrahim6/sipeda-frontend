@@ -183,7 +183,7 @@ export default function SertifikatDonor({ nama, golongan_darah, total_donor_berh
                   <span style={{ fontSize: 13, fontWeight: 700, color: '#fff', letterSpacing: 2 }}>SIPEDA</span>
                   <Droplets style={{ width: 20, height: 20, color: '#fff', fill: '#fff' }} />
                 </div>
-                <div style={{ fontSize: 9, color: 'rgba(255,255,255,0.7)', letterSpacing: 1 }}>PMI KABUPATEN INDRAMAYU</div>
+                <div style={{ fontSize: 9, color: 'rgba(255,255,255,0.7)', letterSpacing: 1 }}>CONTOH, PROYEK MATA KULIAH</div>
               </div>
 
               {/* Title */}
@@ -213,7 +213,7 @@ export default function SertifikatDonor({ nama, golongan_darah, total_donor_berh
               </div>
 
               <div style={{ fontSize: 12, fontWeight: 600, color: '#374151', marginBottom: 2 }}>
-                PMI Kabupaten Indramayu
+                SIPEDA (contoh, bukan sertifikat resmi)
               </div>
 
               {/* Details card */}

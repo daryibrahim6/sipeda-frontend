@@ -5,7 +5,7 @@ type Props = {
   label?: string;
 };
 
-export function ArticleImagePlaceholder({ className = '', label = 'PMI Indramayu' }: Props) {
+export function ArticleImagePlaceholder({ className = '', label = 'SIPEDA' }: Props) {
   return (
     <div
       className={`w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-[#C62828] via-[#B71C1C] to-[#8E0000] text-white ${className}`}

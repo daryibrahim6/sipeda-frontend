@@ -10,7 +10,7 @@ import { BLOOD_ORDER, STOCK_BAR_COLORS, STOCK_TEXT_COLORS, STOCK_LABEL } from '@
 
 export const metadata: Metadata = {
   title: 'Stok Darah',
-  description: 'Cek ketersediaan stok darah real-time di PMI dan fasilitas kesehatan Kabupaten Indramayu.',
+  description: 'Contoh halaman stok darah dari proyek mata kuliah SIPEDA.',
 };
 
 export const revalidate = 30;
@@ -52,7 +52,7 @@ export default async function StokDarahPage() {
       <PageHeader
         badge={{ icon: <span className="relative flex h-2 w-2"><span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[var(--color-primary-muted)] opacity-75" /><span className="relative inline-flex rounded-full h-2 w-2 bg-[var(--color-primary)]" /></span>, text: 'Pemantauan Real-time' }}
         title="Stok Darah"
-        description={<>Data ketersediaan darah di seluruh fasilitas kesehatan Kabupaten Indramayu. Diperbarui secara berkala oleh <strong>petugas resmi PMI</strong>.</>}
+        description={<>Contoh tampilan ketersediaan darah per golongan dan lokasi. <strong>Bukan data sungguhan.</strong></>}
         actions={
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-[var(--color-section-alt)] rounded-2xl text-sm text-[var(--color-text-muted)] font-medium border border-[var(--color-border-muted)]">
             <RefreshCw className="w-4 h-4" />
@@ -78,16 +78,11 @@ export default async function StokDarahPage() {
                 </p>
               </div>
               <div className="flex items-center gap-2 flex-shrink-0">
-                <a href={`https://wa.me/?text=${encodeURIComponent(`🚨 *Info Stok Darah — PMI Indramayu*\n\n${sortedSummary.filter(s => s.status !== 'normal').map(s => `${s.golongan_darah}: ${s.status === 'kosong' ? 'KOSONG' : 'KRITIS'} (${s.total} kantong)`).join('\n')}\n\nAyo bantu! Cek jadwal & daftar donor:\n🔗 https://sipeda.vercel.app/jadwal`)}`}
+                <a href={`https://wa.me/?text=${encodeURIComponent(`🚨 *Contoh Stok Darah — SIPEDA (proyek mata kuliah)*\n\n${sortedSummary.filter(s => s.status !== 'normal').map(s => `${s.golongan_darah}: ${s.status === 'kosong' ? 'KOSONG' : 'KRITIS'} (${s.total} kantong)`).join('\n')}\n\nAyo bantu! Cek jadwal & daftar donor:\n🔗 https://sipeda.vercel.app/jadwal`)}`}
                   target="_blank" rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 px-3 py-2.5 bg-[var(--color-primary)]/10 border border-[var(--color-primary)]/20 text-[var(--color-primary)] text-xs font-semibold rounded-2xl hover:bg-[var(--color-primary)]/20 transition-colors min-h-[44px]">
                   <MessageCircle className="w-3.5 h-3.5" />
                   Bagikan
-                </a>
-                <a href="tel:+62234271648"
-                  className="inline-flex items-center gap-1.5 px-3 py-2.5 bg-[var(--color-primary)]/10 border border-[var(--color-primary)]/20 text-[var(--color-primary)] text-xs font-semibold rounded-2xl hover:bg-[var(--color-primary)]/20 transition-colors min-h-[44px]">
-                  <Phone className="w-3.5 h-3.5" />
-                  Hubungi PMI
                 </a>
               </div>
             </div>
@@ -120,7 +115,7 @@ export default async function StokDarahPage() {
           <p className="text-sm text-[var(--color-text-secondary)] mb-8">Total stok dari semua lokasi, digabung per golongan darah.</p>
 
           {sortedSummary.length === 0 ? (
-            <EmptyState icon={<Droplets />} title="Data stok belum tersedia" description="Hubungi PMI Indramayu untuk informasi lebih lanjut" />
+            <EmptyState icon={<Droplets />} title="Data stok belum tersedia" description="Situs ini contoh, jadi data stoknya kosong" />
           ) : (
             <>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-5">
@@ -282,14 +277,8 @@ export default async function StokDarahPage() {
             <div>
               <h3 className="font-semibold text-blue-900 mb-1">Tentang Data Stok</h3>
               <p className="text-sm text-blue-700 leading-relaxed">
-                Data stok yang ditampilkan diperbarui secara berkala oleh petugas PMI Indramayu
-                dan fasilitas kesehatan terkait. Untuk informasi real-time atau kebutuhan
-                mendesak, harap hubungi langsung PMI Kabupaten Indramayu di{' '}
-                <a href="tel:+62234271648" className="font-semibold underline">
-                  0234-271648
-                </a>{' '}
-                atau kunjungi halaman{' '}
-                <a href="/peta" className="font-semibold underline">peta lokasi</a>.
+                Situs ini proyek mata kuliah, jadi angka di halaman ini hanya contoh. Untuk
+                kebutuhan darah, hubungi rumah sakit atau unit donor darah terdekat.
               </p>
             </div>
           </div>
